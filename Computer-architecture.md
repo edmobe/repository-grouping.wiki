@@ -1,2 +1,2 @@
 # Projects
-- [MOESI Protocol Simulator (alpha version)](https://github.com/edmobe/repository-grouping/wiki/Web-development)
+- [MOESI Protocol Simulator (alpha version)](https://edmobe.com/MOESI/)
