@@ -4,5 +4,5 @@
 - [Algorithms optimization](https://github.com/edmobe/repository-grouping/wiki/Algorithms-optimization)
 - [Operating systems](https://github.com/edmobe/repository-grouping/wiki/Operating-systems)
 - [Computer architecture](https://github.com/edmobe/repository-grouping/wiki/Computer-architecture)
-- [Application development](https://github.com/edmobe/repository-grouping/wiki/Application-development)
+- [Mobile applications development](https://github.com/edmobe/repository-grouping/wiki/Mobile-applications-development)
 - [Web development](https://github.com/edmobe/repository-grouping/wiki/Web-development)
