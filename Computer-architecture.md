@@ -3,4 +3,4 @@
 - [x86 Assembly Image Convultion Algorithm](https://github.com/edmobe/x86-image-convolution)
 - [ARM Assembly algorithms](https://github.com/edmobe/arm-assembly)
 - [FPGA TicTacToe in SystemVerilog using VGA](https://github.com/edmobe/TicTacToe)
-- [Vector Processor Implementation](https://github.com/kisung5/CE4302-vector_processor)
+- [Vector Processor SystemVerilog Implementation](https://github.com/kisung5/CE4302-vector_processor)
